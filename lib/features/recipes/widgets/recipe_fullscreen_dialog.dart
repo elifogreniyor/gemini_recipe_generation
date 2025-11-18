@@ -12,7 +12,6 @@ class RecipeDialogScreen extends StatelessWidget {
     required this.recipe,
     required this.actions,
     this.subheading,
-    required String title,
   });
 
   final Recipe recipe;

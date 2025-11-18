@@ -13,11 +13,7 @@ import 'package:material_symbols_icons/symbols.dart';
 import 'package:provider/provider.dart';
 
 class SavedRecipesScreen extends StatefulWidget {
-  const SavedRecipesScreen({
-    super.key,
-    required this.canScroll,
-    required String title,
-  });
+  const SavedRecipesScreen({super.key, required this.canScroll});
 
   final bool canScroll;
 
@@ -263,7 +259,6 @@ class _ListTileState extends State<_ListTile> {
                   icon: Symbols.delete,
                 ),
               ],
-              title: 'Saved Recipe Screen',
             );
           },
         );

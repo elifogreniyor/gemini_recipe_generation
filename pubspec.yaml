@@ -22,6 +22,8 @@ dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.8
+  camera: ^0.11.3
+  device_info_plus: ^12.2.0
 
 dev_dependencies:
   flutter_test:
